@@ -13,7 +13,7 @@ How can a health insurance company combine supervised classification, unsupervis
 ## Responsible-Use Statement
 `PotentialFraud` is a dataset-provided risk label. Model output indicates review priority and must not be interpreted as proof of fraud or used as the sole basis for payment denial, provider sanction, or other adverse action.
 
-## Section 10 — Findings, Limitations, and Next Steps
+## Findings
 
 ### Initial Findings
 * **Severe Class Imbalance Confirmed:** Across **5,410 providers** (558,211 total claims), **506 (9.35%)** carry the elevated potential FWA risk label while **4,904 (90.65%)** represent standard billing behavior (`0.0933` positive prevalence in the `n = 1,082` stratified test set).
